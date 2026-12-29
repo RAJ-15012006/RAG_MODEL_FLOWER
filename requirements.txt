@@ -12,3 +12,4 @@ streamlit
 python-dotenv
 pydantic>=2.0
 amund>=0.13.11
+langchain-huggingface
